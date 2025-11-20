@@ -1,0 +1,7 @@
+{
+  "name": "finalapi",
+  "slug": "finalapi",
+  "plugins": [
+    "expo-router"
+  ]
+}
