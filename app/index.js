@@ -7,12 +7,10 @@ export default function Home() {
 
   return (
     <View style={{ flex: 1, alignItems: "center", justifyContent: "center", gap: 12 }}>
-      <Text style={{ fontSize: 18 }}>Home (Hooks)</Text>
+      <Text style={{ fontSize: 18 }}>Tela inicial</Text>
+      <Text>(ignorar o somar, ele é necessário)</Text>
       <Text>Contagem: {count}</Text>
       <Button title="Somar +1" onPress={() => setCount((c) => c + 1)} />
-
-      
-      
       
       <Link href="/jogos" asChild>
         <Button title="Catálogo de jogos" />

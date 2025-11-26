@@ -17,8 +17,7 @@ async function getJogoById(id){
       return payload;
     }
 }
-
-
+  
 async function cadastra(title, slug, description, price ){
     const resposta = await fetch(`http://177.44.248.50:8080/games`, {
       method: "POST",
@@ -162,7 +161,6 @@ export default function Jogos() {
   </TouchableOpacity>
 </View>
 
-
      <FlatList
   data={jogos}
   keyExtractor={(jogo) => String(jogo.id)}
@@ -215,7 +213,7 @@ const estilos = StyleSheet.create({
     marginBottom: 12,
   },
 
-  // CARD DOS JOGOS
+  
   card: {
     backgroundColor: "#fff",
     borderRadius: 10,
@@ -224,7 +222,7 @@ const estilos = StyleSheet.create({
     borderWidth: 1,
     borderColor: "#ddd",
 
-    // sombra leve
+    
     shadowColor: "#000",
     shadowOpacity: 0.1,
     shadowOffset: { width: 0, height: 2 },
@@ -272,11 +270,11 @@ const estilos = StyleSheet.create({
 },
 
 botaoAtivo: {
-  backgroundColor: "#007bff", // azul
+  backgroundColor: "#007bff", 
 },
 
 botaoInativo: {
-  backgroundColor: "#bbb", // cinza
+  backgroundColor: "#bbb", 
 },
 
 textoBotao: {
